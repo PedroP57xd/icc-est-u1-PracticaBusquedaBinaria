@@ -1,18 +1,12 @@
-## Getting Started
+# Estructura de datos
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+**Estudiante:** Pedro Panjón
 
-## Folder Structure
+## Metodo de Busqueda Binaria
 
-The workspace contains two folders by default, where:
+### SORT SELECTION
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+    1. Metodo de Busqueda binaria
+![Ejercicio 1](Assets/Practica%20Busqueda%20Binaria.png)
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+    Nota: Profe no esta habilitado el espacio en el avac(esta cerrado), pero usted me dijo que le suba hasta la media noche, en todo caso este es el ultimo commit dentro de la fecha establecida. gracias

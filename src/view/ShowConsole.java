@@ -8,7 +8,7 @@ public class ShowConsole {
     Scanner scanner = new Scanner(System.in);
 
     public void mostrarmensaje(String msg) {
-        System.out.println(msg);
+        System.out.print(msg);
     }
 
     public int numPers() {
